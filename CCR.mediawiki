@@ -9,8 +9,6 @@ __TOC__
 
 = Node Overview =
 
-
-== Available Nodes ==
 Important Tags to take note of:
 *Cluster: Group of partitions on a head node 
 **Example: mae, industry, ub-hpc
@@ -22,7 +20,7 @@ Important Tags to take note of:
 **Example: 23 GB = 23000 MB
 *Constraints: IMPORTANT!!! These must be used to force your jobs onto the node you want!
 
-==== Constraints ====
+== Constraints ==
 What the constraint tags mean:
 *IB : Infiniband, Nodes with infiniband allow for multi-node jobs. Nodes without them will not run properly for multi-node jobs
 *The other constraint gives the head node directions about which nodes are allowed to run the given job
@@ -31,7 +29,7 @@ What the constraint tags mean:
 These constraints along with all the other tags in the slurmscripts are how we maintain an orderly cluster.
 Please do not waste computational resources by running a simple DOS calculation on the high memory nodes.
 
-==== QOS ====
+== QOS ==
 According to one CCR update (June 25-29, 2018), a valid QOS is required in slurmscripts, eq:
 <pre>
 #SBATCH --partition=general-compute 
@@ -46,7 +44,7 @@ If you have a question please ask before you submit.
 
 <br>
 
-=== SLURM Submit Script ===
+= What is a SLURM Script =
 
 Example of environmental variables to set for any SLURM submit script:
 
@@ -65,7 +63,7 @@ Example of environmental variables to set for any SLURM submit script:
 #SBATCH --constraint= (constraint tags: IB, CPN-L5520)
 </pre>
 
-==== SLURM Script Example ====
+== SLURM Script Example ==
 
 <pre>#!/bin/sh
 #SBATCH --nodes=2
@@ -91,7 +89,7 @@ echo "END"
 
 <br>
 
-=== Determining What Parameters to Use ===
+= Determining What Parameters to Use =
 
 To display this from the terminal use the command:
 
@@ -113,7 +111,7 @@ general-compute* cpn-d09-14-02                                    8        1    
 general-compute* cpn-d15-33,cpn-d16-[15-16]                       8        3        23000    CPU-L5520,INTEL
 </pre>
 
-=== Submitting a SLURM Script ===
+= Submitting a SLURM Script =
 
 <pre>$ sbatch (enter slurm script name here)</pre>
 
@@ -124,7 +122,7 @@ For example:
 Submitted batch job 9999 on cluster general-compute</pre>
 
 
-=== Canceling a SLURM Script ===
+= Canceling a SLURM Script =
 
 <pre>$ scancel –M (cluster name) (job number)</pre>
 
@@ -139,7 +137,7 @@ For example:
 <pre>someone@rush:~$ > scancel –M ub-hpc –u someone</pre>
 
 
-=== Checking a SLURM Script ===
+= Checking a SLURM Script =
 
 <pre>$ squeue –M (cluster name) –p (partition name)</pre>
 

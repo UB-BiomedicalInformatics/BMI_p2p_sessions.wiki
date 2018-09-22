@@ -7,13 +7,13 @@ Introduction to the University at Buffalo Center for Computational Resources.
 __TOC__
 
 
-=== Node Overview ===
+= Node Overview =
 
 
-==== Available Nodes ====
+== Available Nodes ==
 Important Tags to take note of:
 *Cluster: Group of partitions on a head node 
-**Example: Mae, Industry, ub-hpc
+**Example: mae, industry, ub-hpc
 *Partition: Group of nodes within a cluster
 **Example: compbio, scavenger, gpu, general-compute
 *Nodes: The official names of the computing nodes (only used when logging directly onto a node, can only be done when the user has a job running on that node)
@@ -26,7 +26,7 @@ Important Tags to take note of:
 What the constraint tags mean:
 *IB : Infiniband, Nodes with infiniband allow for multi-node jobs. Nodes without them will not run properly for multi-node jobs
 *The other constraint gives the head node directions about which nodes are allowed to run the given job
-*Example: CPU-E5-2430 means the job can only run on the 12 processor 48 Gb nodes.
+*Example: CPU-E5-2430 means the job can only run on the 12 processor 48 GB nodes.
 
 These constraints along with all the other tags in the slurmscripts are how we maintain an orderly cluster.
 Please do not waste computational resources by running a simple DOS calculation on the high memory nodes.
@@ -51,17 +51,17 @@ If you have a question please ask before you submit.
 Example of environmental variables to set for any SLURM submit script:
 
 <pre>#!/bin/sh
-#SBATCH --nodes= (number of nodes required)
-#SBATCH --tasks-per-node= (number of processors on node)
+#SBATCH --nodes= (number of nodes required: 1)
+#SBATCH --ntasks-per-node= (number of processors on node: 12)
 #SBATCH --cluster= (Name of cluster: ub-hpc)
 #SBATCH --partition= (Name of partition: general-compute)
 #SBATCH --qos= (general-compute, compbio, etc.)
-#SBATCH --job-name= (job name)
-#SBATCH --output=job.out
-#SBATCH --error=job.err
-#SBATCH --mail-user= (email address of user)
-#SBATCH --mail-type=end
-#SBATCH --mem= (Memory allocation in Mb: 23000)
+#SBATCH --job-name= (job name: test)
+#SBATCH --output= (output file name: test.out)
+#SBATCH --error= (error file name: test.err)
+#SBATCH --mail-user= (email address of user: someone@buffalo.edu)
+#SBATCH --mail-type= (when to email: end, all)
+#SBATCH --mem= (Memory allocation in MB: 23000)
 #SBATCH --constraint= (constraint tags: IB, CPN-L5520)
 </pre>
 

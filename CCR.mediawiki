@@ -1,5 +1,5 @@
 <nowiki>
-Introduction to the University at Buffalo Center for Computational Resources.
+Introduction to the University at Buffalo Center for Computational Resources (CCR).
 </nowiki>
 
 <br>

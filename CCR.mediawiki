@@ -6,6 +6,21 @@ Introduction to the University at Buffalo Center for Computational Resources.
 
 __TOC__
 
+= Logging into CCR =
+
+== ssh ==
+
+secure socket shell - used to securely access a remote computer
+
+<pre>$ ssh someone@vortex.ccr.buffalo.edu</pre> 
+
+== PuTTY ==
+
+[http://www.buffalo.edu/ubit/service-guides/software/downloading/windows-software/managing-your-software/putty.html PuTTY]
+
+*hostname: vortex.ccr.buffalo.edu
+*username: UB username
+*port: 22
 
 = Node Overview =
 

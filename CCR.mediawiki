@@ -8,7 +8,7 @@ __TOC__
 
 = Logging into CCR =
 
-== ssh ==
+== SSH ==
 
 secure socket shell - used to securely access a remote computer
 
@@ -104,7 +104,7 @@ echo "END"
 
 <br>
 
-= Determining What Parameters to Use =
+= What Parameters to Use? =
 
 To display this from the terminal use the command:
 
@@ -171,15 +171,15 @@ CLUSTER: chemistry
      5       general-compute        PH2-from        jane_doe      R    7:44:18         1     cpn-p26-33
 </pre>
 
-= Copying files =
+= Copying Files Remotely =
 
-== scp ==
+== SCP ==
 
 secure copy - opens an ssh connection to transfer files between local and remote compputers
 
 <pre>scp someone@vortex.ccr.buffalo.edu:pathname/filename filename</pre>
 
-== sftp == 
+== SFTP == 
 
 secure file transfer protocol
 

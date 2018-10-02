@@ -1,5 +1,5 @@
-<p>To get to project space in terminal:
-  cd projects/academic</p>
+To get to project space in terminal:
+  cd projects/academic
 
 Find your PI's directory:
   ls

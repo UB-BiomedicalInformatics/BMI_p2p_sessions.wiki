@@ -15,3 +15,17 @@ Make your own directory in your PI's directory:
   cd your-PI-directory
     mkdir your-directory-name
 
+To find what modules are in your environment:
+    module list
+
+To find available modules for python:
+    module avail python
+
+To load module:
+    module load python
+
+To run on the loaded python:
+    python -python file-
+
+
+

@@ -170,3 +170,27 @@ CLUSTER: chemistry
      6       general-compute        ph1-U           jane_doe      R   23:00:57         1     cpn-p26-29
      5       general-compute        PH2-from        jane_doe      R    7:44:18         1     cpn-p26-33
 </pre>
+
+= Copying files =
+
+== scp ==
+
+secure copy - opens an ssh connection to transfer files between local and remote compputers
+
+<pre>scp someone@vortex.ccr.buffalo.edu:pathname/filename filename</pre>
+
+== sftp == 
+
+secure file transfer protocol
+
+<pre>$ sftp vortex.ccr.buffalo.edu
+     Connected to vortex.ccr.buffalo.edu
+     sftp> put filename (Use to upload a file.)
+     sftp> get filename (Use to download a file.)</pre>
+
+== FTP client ==
+
+For Windows users (and Linux and Mac OS X if the command line isn't for you), use [https://filezilla-project.org FileZilla].
+
+
+

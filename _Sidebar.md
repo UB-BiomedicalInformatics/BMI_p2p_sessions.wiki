@@ -30,7 +30,7 @@ To run on the loaded python:
 To edit in vim:
     vim -file name-
 
-To save in vim: ":w"
+To save in vim: :w
 
 To exit in vim: ":q"
 

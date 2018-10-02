@@ -13,6 +13,5 @@ Find out how much space available for your group:
 
 Make your own directory in your PI's directory:
   cd your-PI-directory
- 
-  mkdir your-directory-name
+    mkdir your-directory-name
 

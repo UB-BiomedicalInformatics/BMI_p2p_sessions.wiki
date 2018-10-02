@@ -27,3 +27,10 @@ To load module:
 To run on the loaded python:
     python -your.py file-
 
+To edit in vim:
+    vim -file name-
+
+To save in vim: ":w"
+
+To exit in vim: ":q"
+

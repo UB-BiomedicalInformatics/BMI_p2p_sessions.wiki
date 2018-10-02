@@ -25,7 +25,7 @@ To load module:
     module load python
 
 To run on the loaded python:
-    python -python file-
+    python -your.py file-
 
 
 

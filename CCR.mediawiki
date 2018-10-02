@@ -192,5 +192,9 @@ secure file transfer protocol
 
 For Windows users (and Linux and Mac OS X if the command line isn't for you), use [https://filezilla-project.org FileZilla].
 
+*hostname: vortex.ccr.buffalo.edu
+*username: UB username
+*port: 22
+
 
 

@@ -32,5 +32,5 @@ To edit in vim:
 
 To save in vim: :w
 
-To exit in vim: ":q"
+To exit in vim: :q
 

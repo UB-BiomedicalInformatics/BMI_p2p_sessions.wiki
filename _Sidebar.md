@@ -11,7 +11,8 @@ Initialize your usage:
 Find out how much space available for your group:
   iquota -g
 
-Make your own directory in your PI's directory
+Make your own directory in your PI's directory:
   cd your-PI-directory
+ 
   mkdir your-directory-name
 
